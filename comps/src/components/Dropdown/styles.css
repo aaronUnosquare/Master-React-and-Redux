@@ -1,0 +1,6 @@
+.custom-select {
+  background-image: url(../../assets/images/chevron-down-solid.svg);
+  background-size: 1rem;
+  background-position: right 15px center;
+  background-repeat: no-repeat;
+}
